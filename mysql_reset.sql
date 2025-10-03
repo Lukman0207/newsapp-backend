@@ -1,0 +1,3 @@
+ALTER USER 'root'@'localhost' IDENTIFIED BY '';
+ALTER USER 'root'@'localhost' ACCOUNT UNLOCK;
+FLUSH PRIVILEGES;
